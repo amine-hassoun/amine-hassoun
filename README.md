@@ -52,8 +52,6 @@ Production-grade infrastructure and tooling, fully documented and automated:
 - ✅ AWS Solutions Architect – Associate (SAA-C03)
 - ✅ HashiCorp Terraform Associate
 - ✅ Kubernetes Application Developer (CKAD)
-- ✅ AWS Cloud Practitioner (CLF-C02)
-- ✅ Linux Foundation IT Associate (LFCA)
 
 ---
 
