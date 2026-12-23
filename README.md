@@ -3,7 +3,7 @@
 **DevOps Engineer** · Automation · Kubernetes · Terraform · Cloud · CI/CD · Security · Observability
 Open to Remote (Worldwide) · Hybrid/Onsite EU · Open to Relocation
 
-DevOps Engineer with 2+ years of experience delivering cloud infrastructure, CI/CD and automation on AWS in consulting environments. Security (least-privilege IAM, image and IaC scanning, secrets management) and observability built into every system.
+DevOps Engineer with 2+ years of experience delivering cloud infrastructure, CI/CD and automation on AWS and Azure in consulting environments. Security (least-privilege IAM, image and IaC scanning, secrets management) and observability built into every system.
 
 ---
 
@@ -17,7 +17,7 @@ Production-grade infrastructure and tooling, fully documented and automated:
 - ☁️ **AWS**: VPC with Gateway Endpoints, Lambda, DynamoDB, EventBridge, SNS, CloudWatch, IAM with OIDC federation and least privilege
 - 🔁 **GitHub Actions** OIDC pipelines (zero static credentials, gated deploys, Dependabot)
 - 📊 **Observability**: Prometheus/Grafana (app + cluster dashboards), AWS CloudWatch alarms & dashboards
-- 🎯 **Serverless automation**: job-search pipeline at $0/month: Chrome extension (Manifest V3) + Python Lambdas on EventBridge, TF-IDF fit scoring, DynamoDB sparse indexes, SNS email digest, Terraform + checkov CI
+- 🎯 **Job-search tooling**: Chrome extension (Manifest V3) + Python serverless functions that score captured LinkedIn postings and email a ranked digest; Terraform install options for AWS, Google Cloud and Azure, plus a browser-only local mode; checkov and pytest in CI
 - 🍑 **Zero-cost full-stack apps**: installable PWA (Vite, service worker), unit-tested date engine (Vitest), token-guarded serverless sync (Lambda Function URL + DynamoDB, SHA-256 token hash), site and API served by the same Lambda, all at $0/month
 - 🐧 **Linux & automation**: Bash and Python scripting, Ansible playbooks/roles, systemd/journalctl troubleshooting, SSH/sysctl/auditd hardening
 - 📝 **Production READMEs**: architecture diagrams, cost tables, security decisions, lessons learned
@@ -38,7 +38,7 @@ Production-grade infrastructure and tooling, fully documented and automated:
 |---|---|---|
 | [devops-k8s-pipeline](https://github.com/amine-hassoun/devops-k8s-pipeline) | K8s · Helm · GitHub Actions · Docker · Prometheus/Grafana | GitOps deployment, Sealed Secrets, HPA, RBAC, Trivy scanning, full observability stack |
 | [aws-terraform-infra](https://github.com/amine-hassoun/aws-terraform-infra) | Terraform · AWS · Lambda · DynamoDB | Serverless AWS stack, OIDC CI/CD, plan-on-PR, checkov, Dependabot, $0/month by design |
-| [job-radar](https://github.com/amine-hassoun/job-radar) | Python · Terraform · AWS Lambda · DynamoDB · Chrome extension | Serverless job-search pipeline: captures postings, fit-scores them, emails a daily digest. Sparse GSIs, cost-guard CI, checkov, $0/month |
+| [job-radar](https://github.com/amine-hassoun/job-radar) | Chrome extension · Python · Terraform · AWS / Google Cloud / Azure | Captures and ranks job postings, emails a daily digest; local mode or cloud install options; checkov and pytest in CI |
 
 ---
 
@@ -49,11 +49,11 @@ Production-grade infrastructure and tooling, fully documented and automated:
 
 **Practice-validated certification tracks:**
 
-- ✅ AWS Certified Solutions Architect – Associate (SAA-C03)
-- ✅ HashiCorp Certified: Terraform Associate
-- ✅ Certified Kubernetes Application Developer (CKAD)
-- ✅ AWS Certified Cloud Practitioner (CLF-C02)
-- ✅ Linux Foundation Certified IT Associate (LFCA)
+- ✅ AWS Solutions Architect – Associate (SAA-C03)
+- ✅ HashiCorp Terraform Associate
+- ✅ Kubernetes Application Developer (CKAD)
+- ✅ AWS Cloud Practitioner (CLF-C02)
+- ✅ Linux Foundation IT Associate (LFCA)
 
 ---
 
